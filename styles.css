@@ -1,0 +1,29 @@
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:80px}body{font:16px/1.65 Manrope,sans-serif;color:#243444;background:#fff}
+h1,h2,h3{font-family:"Libre Caslon Text",serif;color:#102D46;line-height:1.25;margin-bottom:16px}h1{font-size:clamp(2.4rem,6vw,4.5rem)}h2{font-size:clamp(1.8rem,3.5vw,2.6rem)}h3{font-size:1.2rem}p{margin-bottom:14px;max-width:70ch}a{color:#173E5D}:focus-visible{outline:3px solid #C49A50;outline-offset:2px}
+header{position:sticky;top:0;z-index:2;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding:14px 5%;background:#fff;border-bottom:1px solid #C49A50}.logo{display:flex;gap:10px;align-items:center;font:700 1.3rem "Libre Caslon Text",serif;text-decoration:none}nav{display:flex;gap:20px;align-items:center;flex-wrap:wrap}nav a{text-decoration:none;font-size:.9rem}#menu{display:none}
+.btn{display:inline-block;background:#C49A50;color:#102D46;border:1px solid #C49A50;padding:12px 22px;font:700 .9rem Manrope,sans-serif;text-decoration:none;cursor:pointer;margin:4px 0}
+section{padding:80px max(5%,calc(50% - 560px))}.tint{background:#F3F6F8}
+.hero{min-height:80vh;display:flex;align-items:center;background:url(hero.svg) bottom/100% auto no-repeat,#102D46;color:#fff;padding-bottom:180px}.hero h1{color:#fff;max-width:14ch}.lead{font-size:1.25rem;color:#e3c58c}.ghost{background:none;color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:28px;margin-top:28px;padding:0}
+.cards{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}article{background:#fff;padding:32px;border-top:4px solid #C49A50;display:flex;flex-direction:column}article:nth-child(2){border-color:#173E5D}article:nth-child(3){border-color:#102D46}article ul{padding-left:18px;margin-bottom:20px}.more{margin-top:auto;font-weight:700}svg{width:40px;fill:none;stroke:#C49A50;stroke-width:1.5;margin-bottom:16px}
+.rule{border-left:2px solid #C49A50;padding-left:18px}.navy{background:#102D46;color:#fff}.navy h2{color:#fff}ol{counter-reset:s;list-style:none}ol li{counter-increment:s;border-top:1px solid #C49A50;padding-top:16px}ol li:before{content:"Step " counter(s);display:block;color:#C49A50}
+.ind{columns:2 280px;list-style:none;padding:0}.ind li{font:1.25rem "Libre Caslon Text",serif;padding:16px 0;border-bottom:1px solid #ccd6de;break-inside:avoid}
+details{border-bottom:1px solid #ccd6de;padding:16px 0;max-width:800px}summary{cursor:pointer;font-weight:700}details p{margin-top:10px}
+.split{display:grid;grid-template-columns:1fr 2fr;gap:40px}form{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-content:start}label{font-weight:600;font-size:.9rem}input,select,textarea{display:block;width:100%;padding:11px;border:1px solid #aab8c4;font:inherit;background:#fff;color:inherit}.full{grid-column:1/-1}
+footer{background:#0b2135;color:#dbe4ec;padding:56px 5% 24px;font-size:.9rem}footer h3{color:#C49A50}footer a{color:#fff;display:inline-block;margin-right:18px}footer .grid{margin:0 0 28px}footer .grid a{display:block}
+@media(max-width:1000px){#menu{display:block;padding:8px 14px}nav{display:none;width:100%;flex-direction:column;align-items:flex-start}nav.open{display:flex}section:not(.hero){padding-top:56px;padding-bottom:56px}}
+@media(max-width:700px){.split,form{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:no-preference){.fade{opacity:0;transform:translateY(12px);transition:.6s}.fade.in{opacity:1;transform:none}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+[hidden]{display:none!important}
+#contact{background:#F3F6F8}
+.split{grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:0;margin-top:24px;align-items:stretch;border:1px solid #d5dee6;background:#fff}
+.info{background:#102D46;color:#fff;padding:36px;overflow-wrap:anywhere}.info h3{color:#fff}
+.info dt{color:#C49A50;font-weight:700;font-size:.85rem;margin-top:20px}.info dd{margin:2px 0 0}.info .btn{display:block;text-align:center;margin-top:32px}
+#form{padding:36px;gap:20px 16px}
+#form label{display:flex;flex-direction:column;gap:6px;min-width:0}
+#form input,#form select{height:48px}
+#form input,#form select,#form textarea{margin:0;border-radius:4px}
+#form textarea{resize:vertical}
+#form p{margin:0;font-size:.85rem}#form p:empty{display:none}
+#form button{width:100%;min-height:50px;border-radius:4px}
+@media(max-width:700px){.split,#form{grid-template-columns:minmax(0,1fr)}.info,#form{padding:24px}}
